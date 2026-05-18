@@ -1,0 +1,144 @@
+{
+  "announcements": [
+    {
+      "id": "1",
+      "title": "Youth Conference 2026",
+      "content": "Get ready for an explosive time in the presence of God. Join us from April 15th - 17th. Free registration.",
+      "date": "2026-03-10",
+      "author": "Announcements Admin"
+    },
+    {
+      "id": "2",
+      "title": "Mid-week Prayer Service",
+      "content": "Remember to join our physical and online prayer service this Wednesday at 6 PM. Theme: \"Breaking Limits\".",
+      "date": "2026-03-08",
+      "author": "Announcements Admin"
+    }
+  ],
+  "serviceSchedule": [
+    {
+      "id": "schedule-1",
+      "title": "Sunday Celebration",
+      "subtitle": "Main auditorium service",
+      "time": "9:00 AM"
+    },
+    {
+      "id": "schedule-2",
+      "title": "Mid-Week Prayer",
+      "subtitle": "Wednesday power hour",
+      "time": "6:00 PM"
+    },
+    {
+      "id": "schedule-3",
+      "title": "Communion Service",
+      "subtitle": "First Sunday encounter",
+      "time": "1st Sunday"
+    },
+    {
+      "id": "schedule-4",
+      "title": "Night of Wonders",
+      "subtitle": "Monthly revival gathering",
+      "time": "Last Friday"
+    }
+  ],
+  "pastorPosts": [
+    {
+      "id": "1",
+      "type": "verse",
+      "title": "Verse of the Day",
+      "content": "For I know the thoughts that I think toward you, saith the Lord, thoughts of peace, and not of evil, to give you an expected end.",
+      "reference": "Jeremiah 29:11 (KJV)",
+      "date": "2026-03-12"
+    },
+    {
+      "id": "2",
+      "type": "quote",
+      "title": "Daily Inspiration",
+      "content": "Faith does not deny the existence of trouble; it denies trouble the power to dictate your life.",
+      "date": "2026-03-11"
+    }
+  ],
+  "albums": [
+    {
+      "id": "album-1",
+      "title": "Sunday Worship Service - March 8",
+      "description": "Moments from our powerful time of worship and praise.",
+      "date": "2026-03-08",
+      "photos": [
+        "https://images.unsplash.com/photo-1510531704581-5b2870972060?auto=format&fit=crop&q=80&w=800",
+        "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800",
+        "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&q=80&w=800"
+      ]
+    }
+  ],
+  "sermons": [
+    {
+      "id": "sermon-1",
+      "title": "Unwavering Faith in Shaking Times",
+      "preacher": "Pastor John",
+      "date": "2026-03-08",
+      "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "description": "Learn how to anchor your soul in God's promises when the world seems to be spinning out of control."
+    }
+  ],
+  "livestream": {
+    "isLive": false,
+    "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  },
+  "branding": {
+    "siteName": "Christ Chapel",
+    "shortName": "CC",
+    "browserTitleSuffix": "Divine Community Platform",
+    "instagramUrl": "https://www.instagram.com/christchapelbarrie?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+    "facebookUrl": "https://facebook.com/RCCGChristChapelBarrie",
+    "youtubeUrl": "https://www.youtube.com/@ChristChapeltv",
+    "logoUrl": "",
+    "faviconUrl": "",
+    "heroBadge": "Welcome to Christ Chapel",
+    "heroTitle": "Connecting People to God's Purpose",
+    "heroSubtitle": "Experience vibrant worship, authentic community, and biblical life teachings to guide you every step of the way.",
+    "primaryEmail": "contact@christchapel.org",
+    "primaryPhone": "+1 (800) 555-AMEN",
+    "addressLine1": "Christ Chapel Main Auditorium",
+    "addressLine2": "100 Gospel Avenue, Faith City, FC 900223",
+    "footerText": "© 2026 Christ Chapel Ministry Network. Preaching reconciliation & eternal fellowship.",
+    "footerSubtext": "Secure backend admin console access via employee accounts",
+    "contactMapImageUrl": "https://images.unsplash.com/photo-1524661135309-5183cde3290e?auto=format&fit=crop&q=80&w=600"
+  },
+  "theme": {
+    "appBackground": "#f8fafc",
+    "navBackground": "#ffffff",
+    "navText": "#0f172a",
+    "navMutedText": "#64748b",
+    "navAccent": "#4f46e5",
+    "navAccentSoft": "#eef2ff",
+    "heroFrom": "#312e81",
+    "heroVia": "#0f172a",
+    "heroTo": "#78350f",
+    "heroText": "#ffffff",
+    "primaryButton": "#dc2626",
+    "primaryButtonText": "#ffffff",
+    "secondaryButton": "#ffffff1a",
+    "secondaryButtonText": "#ffffff",
+    "footerBackground": "#0f172a",
+    "footerText": "#94a3b8",
+    "footerMutedText": "#475569"
+  },
+  "todaysHymn": {
+    "title": "Great Is Thy Faithfulness",
+    "summary": "A steady song of gratitude that reminds the church God stays constant through every season.",
+    "reference": "Morning Hymn Reflection",
+    "content": "Today's hymn invites us to begin with gratitude and trust. As we sing about God's faithfulness, we remember that His mercy is not occasional, it is fresh every morning.\n\nUse this hymn as a personal prayer today: thank God for yesterday's help, ask for strength for today's assignments, and rest in His promise for tomorrow.\n\nAs you worship, let each line draw your heart back to the truth that God's love is dependable, His presence is near, and His grace is enough for every step.",
+    "updatedAt": "2026-03-12",
+    "updatedBy": "Pastor John"
+  },
+  "testimonies": [
+    {
+      "id": "1",
+      "name": "Sister Grace",
+      "content": "God healed me of chronic back pain during the prayer meeting!",
+      "date": "2026-03-05",
+      "approved": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+.DS_Store
+church-data.json
+server/uploads/
+server/data/church-data.json
+Churchkey.pem
+/Contact.tsx
