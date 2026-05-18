@@ -1,0 +1,16 @@
+[Unit]
+Description=Christ Chapel Church API
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/var/www/church-website-management-system
+ExecStart=/usr/bin/node /var/www/church-website-management-system/server/index.js
+Restart=always
+RestartSec=5
+Environment=CHURCH_API_PORT=3001
+Environment=CHURCH_JWT_SECRET=replace-this-with-a-long-random-secret
+Environment=CHURCH_DATA_FILE=/var/www/church-data/church-data.json
+
+[Install]
+WantedBy=multi-user.target
